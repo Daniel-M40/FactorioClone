@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/Common/Components/Button/CustomButton.uss?fileID=7433441132597879392&amp;guid=6ac6b254a72382549bea125ff178760a&amp;type=3#CustomButton" />
+    <Style src="project://database/Assets/UI%20Toolkit/PauseMenuUI/PauseMenu.uss?fileID=7433441132597879392&amp;guid=81460534e31347db897c0b5ed4f7953d&amp;type=3#PauseMenu" />
+    <ui:VisualElement name="Root" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.7); align-items: center; justify-content: center;">
+        <ui:VisualElement name="PauseMenu" class="popup-container-sm">
+            <ui:Label text="PAUSED" class="popup-title" />
+            <ui:Button text="Resume" name="ResumeButton" class="menu-button" />
+            <ui:Button text="Settings" name="SettingsButton" class="menu-button" />
+            <ui:Button text="Main Menu" name="MainMenuButton" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

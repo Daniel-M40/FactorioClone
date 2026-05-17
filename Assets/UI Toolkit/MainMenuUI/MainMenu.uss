@@ -1,0 +1,27 @@
+.main-menu-root {
+    flex-grow: 1;
+    background-color: rgb(20, 20, 30);
+    align-items: center;
+    justify-content: center;
+}
+
+.main-menu-title {
+    font-size: 56px;
+    color: rgb(220, 50, 50);
+    -unity-font-style: bold;
+    margin-bottom: 5px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+}
+
+.main-menu-subtitle {
+    font-size: 24px;
+    color: rgb(180, 180, 180);
+    -unity-font-style: italic;
+    margin-bottom: 40px;
+}
+
+.button-container {
+    align-items: center;
+    margin-top: 20px;
+}

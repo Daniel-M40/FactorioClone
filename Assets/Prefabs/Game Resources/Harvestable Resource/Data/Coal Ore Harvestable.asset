@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80661b25600d439fb7ec1f0bfa5d59cd, type: 3}
+  m_Name: Coal Ore Harvestable
+  m_EditorClassIdentifier: Assembly-CSharp::GameResources.Havestable.HarvestableResourceData
+  itemName: Coal Ore
+  itemSprite: {fileID: -1098734486, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+  resourceData: {fileID: 11400000, guid: 4f931a271ff607d4cab00e0d41b838ba, type: 2}
+  resource: {fileID: 6183521804854872333, guid: f629f20cf21b89943b9ffbf2afa174cf, type: 3}
+  totalAmount: 2000

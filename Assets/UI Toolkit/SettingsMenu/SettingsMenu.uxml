@@ -1,0 +1,44 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/SettingsMenu/SettingsMenu.uss?fileID=7433441132597879392&amp;guid=0a7bf16eb9bb4beebd237a280a9128f8&amp;type=3#SettingsMenu" />
+    <ui:VisualElement name="Root" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.7); align-items: center; justify-content: center;">
+        <ui:VisualElement name="SettingsMenu" class="popup-container-sm">
+            <ui:Label text="SETTINGS" class="popup-title" />
+            <ui:VisualElement name="TabBar" class="tab-bar">
+                <ui:Button text="Graphics" name="GraphicsTab" class="tab-button tab-active" />
+                <ui:Button text="Audio" name="AudioTab" class="tab-button" />
+                <ui:Button text="Advanced" name="AdvancedTab" class="tab-button" />
+            </ui:VisualElement>
+            <ui:VisualElement name="TabContent" class="tab-content">
+                <ui:VisualElement name="GraphicsContent" class="tab-panel tab-active">
+                    <ui:Label text="Resolution" class="setting-label" />
+                    <ui:DropdownField name="ResolutionDropdown" class="setting-dropdown" />
+                    <ui:Label text="Quality" class="setting-label" />
+                    <ui:DropdownField name="QualityDropdown" class="setting-dropdown" />
+                    <ui:Label text="Fullscreen" class="setting-label" />
+                    <ui:Toggle name="FullscreenToggle" class="setting-toggle" />
+                    <ui:Label text="V-Sync" class="setting-label" />
+                    <ui:Toggle name="VsyncToggle" class="setting-toggle" />
+                </ui:VisualElement>
+                <ui:VisualElement name="AudioContent" class="tab-panel">
+                    <ui:Label text="Master Volume" class="setting-label" />
+                    <ui:Slider name="MasterVolumeSlider" low-value="0" high-value="100" value="100" class="setting-slider" />
+                    <ui:Label text="Music Volume" class="setting-label" />
+                    <ui:Slider name="MusicVolumeSlider" low-value="0" high-value="100" value="100" class="setting-slider" />
+                    <ui:Label text="SFX Volume" class="setting-label" />
+                    <ui:Slider name="SFXVolumeSlider" low-value="0" high-value="100" value="100" class="setting-slider" />
+                </ui:VisualElement>
+                <ui:VisualElement name="AdvancedContent" class="tab-panel">
+                    <ui:Button text="CLEAR ALL DATA" name="ClearDataButton" class="btn-danger" />
+                    <ui:Label text="Note:" class="note" />
+                    <ui:Label text="This will clear all worlds and stats and completely delete the data" class="note" />
+                    <ui:Label text="Once done the application will close" class="note" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:Button text="Save" name="SaveButton" class="menu-button btn-primary" />
+                <ui:Button text="Back" name="BackButton" class="menu-button btn-danger" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

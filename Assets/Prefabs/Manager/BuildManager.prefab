@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2645533039547491379
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1358217557068317470}
+  - component: {fileID: 1943079884539945869}
+  m_Layer: 0
+  m_Name: BuildManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1358217557068317470
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2645533039547491379}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.11812, y: -4.09354, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1943079884539945869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2645533039547491379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec6221b081bb6b24d8890fc901cb8550, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Building.BuildManager
+  availableMachines:
+  - {fileID: 11400000, guid: 1eb7363db30c3724793015b2e182381d, type: 2}
+  - {fileID: 11400000, guid: e282f9589a5eced4eacfe3cea4aa236a, type: 2}
+  - {fileID: 11400000, guid: 9e59b8ba4d9fb2c4791da1a9fe5cd74b, type: 2}
+  - {fileID: 11400000, guid: bdb527545f839ad4196d7c8616a5e845, type: 2}
+  - {fileID: 11400000, guid: 5dda50a0c9b9cc94daabd692b9b71e53, type: 2}
+  - {fileID: 11400000, guid: e7405305c0bf22d4ea3533f3f8f29624, type: 2}
+  - {fileID: 11400000, guid: 0c2ff8db6eb8f224bb5a87f0c28caf88, type: 2}
+  - {fileID: 11400000, guid: d78702294c032c24ab26480635d1bcd4, type: 2}
+  - {fileID: 11400000, guid: 1681efc85f84a0441ac1a80096edd3e9, type: 2}
+  - {fileID: 11400000, guid: 75e711cf0277d3b48a9e4066f2ada8e5, type: 2}
+  placementGrid: {fileID: 0}
+  playerInput: {fileID: 0}
+  ghostValidColor: {r: 0, g: 1, b: 0, a: 0.4}
+  ghostInvalidColor: {r: 1, g: 0, b: 0, a: 0.4}
+  placementSfx:
+  - {fileID: 8300000, guid: 2f830566e67f7c240864c47704a30e69, type: 3}
+  invalidPlacementSfx:
+  - {fileID: 8300000, guid: d66984f3fa9d62b439e1959d3e1ebfdf, type: 3}
+  removeSfx:
+  - {fileID: 8300000, guid: d66984f3fa9d62b439e1959d3e1ebfdf, type: 3}

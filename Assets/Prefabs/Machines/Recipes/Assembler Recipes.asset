@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13ff803b8303481898a699200a77afb3, type: 3}
+  m_Name: Assembler Recipes
+  m_EditorClassIdentifier: Assembly-CSharp::Machines.Behaviour.RecipeHandler
+  recipeData:
+  - ingredients:
+    - item: {fileID: 3701819235900014140, guid: 2d288fb7b3c1b3847bc120f963aa3211, type: 3}
+      qty: 2
+    output:
+      item: {fileID: 3701819235900014140, guid: c3446ed014de7a04bbf70fa7b507cb08, type: 3}
+      qty: 1
+  - ingredients:
+    - item: {fileID: 3701819235900014140, guid: 04fb9925300f002408ef89dcd2bf5831, type: 3}
+      qty: 2
+    output:
+      item: {fileID: 3701819235900014140, guid: 254742b33576d174ea32d0dce8a55e2c, type: 3}
+      qty: 1
+  - ingredients:
+    - item: {fileID: 3701819235900014140, guid: c3446ed014de7a04bbf70fa7b507cb08, type: 3}
+      qty: 1
+    - item: {fileID: 3701819235900014140, guid: 828344447840dc244aed52e2b6d5a64f, type: 3}
+      qty: 1
+    output:
+      item: {fileID: 3701819235900014140, guid: 12ae68340d109d645ad44ab17cfbb440, type: 3}
+      qty: 1
+  - ingredients:
+    - item: {fileID: 3701819235900014140, guid: 659839ad8f278ca4a891e4bf1cacf539, type: 3}
+      qty: 1
+    - item: {fileID: 3701819235900014140, guid: 04fb9925300f002408ef89dcd2bf5831, type: 3}
+      qty: 1
+    output:
+      item: {fileID: 3701819235900014140, guid: 765e68de91bb7e043adca366e8df2cea, type: 3}
+      qty: 1
+  - ingredients:
+    - item: {fileID: 3701819235900014140, guid: c3446ed014de7a04bbf70fa7b507cb08, type: 3}
+      qty: 1
+    - item: {fileID: 3701819235900014140, guid: 254742b33576d174ea32d0dce8a55e2c, type: 3}
+      qty: 1
+    output:
+      item: {fileID: 3701819235900014140, guid: 828344447840dc244aed52e2b6d5a64f, type: 3}
+      qty: 1

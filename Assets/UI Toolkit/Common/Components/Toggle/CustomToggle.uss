@@ -1,0 +1,26 @@
+.custom-toggle {
+    width: 80px;
+    height: 40px;
+    background-image: url("project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_OnOffBackground.png?fileID=2800000&guid=467419285df6b804cad3f7596f9ecc90&type=3#ButtonText_OnOffBackground");
+    border-width: 0;
+    background-color: transparent;
+}
+
+.toggle-thumb {
+    width: 30px;
+    height: 30px;
+    background-image: url("project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Blank_OnOffButton.png?fileID=2800000&guid=367061cc732282c47bb1850e8d36be38&type=3#ButtonText_Blank_OnOffButton");
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    transition: left 0.2s ease;
+    border-width: 0;
+    background-color: transparent;
+}
+
+.toggle-thumb--checked {
+    left: 45px;
+    background-image: url("project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Geen_OnOffButton.png?fileID=2800000&guid=2ae6434a182bc354383884f329b228e5&type=3#ButtonText_Geen_OnOffButton");
+    border-width: 0;
+    background-color: transparent;
+}

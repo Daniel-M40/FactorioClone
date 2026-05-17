@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8e1c4d7dda9ca64b87c25a60bfeed55, type: 3}
+  m_Name: Splitter Builder Data
+  m_EditorClassIdentifier: Assembly-CSharp::Machines.MachineDataSO
+  machineName: Splitter
+  icon: {fileID: -8794784875467047093, guid: edf1556f5ec28c84b831ce5389d00f2e, type: 3}
+  prefab: {fileID: 3174921540659966078, guid: 0422911ef4c2e6b4dbc47cee4ddd5953, type: 3}
+  size: {x: 1, y: 1}
+  isConveyor: 0

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f85df4de38ac4dfa807659ddd76e1bdd, type: 3}
+  m_Name: Miner Machine Upgrade
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeSystem.Data.UpgradeData
+  upgradeName: Mining Speed
+  category: 2
+  tiers:
+  - requirements:
+    - item: {fileID: 11400000, guid: 4f931a271ff607d4cab00e0d41b838ba, type: 2}
+      requiredDeliveries: 10
+    speedMultiplier: 1.25
+    requiredHubTier: 1
+  - requirements:
+    - item: {fileID: 11400000, guid: 41fe790e59acc0947b152dc85d17150f, type: 2}
+      requiredDeliveries: 20
+    speedMultiplier: 1.5
+    requiredHubTier: 2
+  - requirements:
+    - item: {fileID: 11400000, guid: ca3d76f6e93ab71469bc9f28fa305454, type: 2}
+      requiredDeliveries: 10
+    speedMultiplier: 2
+    requiredHubTier: 3

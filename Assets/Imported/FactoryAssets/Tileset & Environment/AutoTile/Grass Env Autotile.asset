@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b08ceb78e3b2495b8d808a5860e66794, type: 3}
+  m_Name: Grass Env Autotile
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AutoTile
+  m_DefaultSprite: {fileID: 4277650789521776016, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+  m_DefaultGameObject: {fileID: 0}
+  m_DefaultColliderType: 1
+  m_MaskType: 0
+  m_Random: 1
+  m_AutoTileDictionary:
+    keyData: 0d0000000e0000000b0000000f00000007000000030000000500000001000000000000000c000000040000000a0000000800000002000000
+    valueData:
+    - spriteList:
+      - {fileID: 5578764262453995922, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 3166501825033943041, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: -2052177075152630014, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -5708662862991303163, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 574694645, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 1302442420, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: -1399120523, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 4277650789521776016, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 271270188, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -408184196, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2051207473, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 1702533662, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 305510928, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: -1072968428373782795, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: -849491727, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 5599692822860784219, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 1540653030, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 252575736, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -1834162742, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -1972318827, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -100040437, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 803705704, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 7954101188825611969, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 3128870042963811838, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: -1422862048666359920, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 1168094161, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2113996970, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 12717889, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 1112790144, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 776986948, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 539005112, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: -1266554895, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+    - spriteList:
+      - {fileID: 725965751317125594, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+      textureList:
+      - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+  m_TextureList:
+  - {fileID: 2800000, guid: 5e78add8368205946bda125f82c40fac, type: 3}
+  m_TextureScaleList:
+  - 2.5

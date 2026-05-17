@@ -1,0 +1,17 @@
+{
+    "name": "UIToolkitAssembly",
+    "rootNamespace": "",
+    "references": [
+        "GUID:092971153696433a89e4eb8200aa2e24",
+        "GUID:36cb6bf4d5814864dad64c8df08f1ee9"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

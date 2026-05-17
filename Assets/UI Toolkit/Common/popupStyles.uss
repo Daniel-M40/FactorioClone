@@ -1,0 +1,199 @@
+/* ===== SHARED BUTTON STYLES ===== */
+.menu-button {
+    width: 220px;
+    height: 50px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    border-radius: 5px;
+    border-width: 0;
+}
+
+.menu-button-sm {
+    width: 150px;
+    height: 25px;
+    font-size: 10px;
+    margin-bottom: 15px;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    border-radius: 5px;
+    border-width: 0;
+}
+
+.menu-button:hover {
+    background-color: rgb(70, 70, 70);
+}
+
+
+/* ===== ACTION BUTTONS ===== */
+.action-section {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-primary {
+    width: 220px;
+    height: 55px;
+    font-size: 20px;
+    background-color: rgb(60, 120, 180);
+    border-color: rgb(80, 140, 200);
+    -unity-font-style: bold;
+}
+
+.btn-primary:hover {
+    background-color: rgb(80, 140, 200);
+    border-color: rgb(100, 160, 220);
+}
+
+.btn-primary:active {
+    background-color: rgb(50, 110, 170);
+}
+
+.btn-secondary {
+    width: 150px;
+    height: 55px;
+    font-size: 18px;
+}
+
+.btn-danger-sm {
+    width: 20px;
+    height: 20px;
+    background-color: rgb(180, 60, 60);
+    border-color: rgb(200, 80, 80);
+    -unity-font-style: bold;
+}
+
+.btn-danger-sm:hover {
+    background-color: rgb(200, 80, 80);
+    border-color: rgb(220, 100, 100);
+}
+
+.btn-danger-sm:active {
+    background-color: rgb(170, 50, 50);
+}
+
+
+.btn-danger {
+    width: 220px;
+    height: 55px;
+    font-size: 20px;
+    background-color: rgb(180, 60, 60);
+    border-color: rgb(200, 80, 80);
+    -unity-font-style: bold;
+}
+
+.btn-danger:hover {
+    background-color: rgb(200, 80, 80);
+    border-color: rgb(220, 100, 100);
+}
+
+.btn-danger:active {
+    background-color: rgb(170, 50, 50);
+}
+
+/* ===== SHARED CONTAINER STYLES ===== */
+.popup-container-sm {
+    background-color: rgb(30, 30, 30);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 40px;
+    min-width: 400px;
+    align-items: center;
+}
+
+.popup-container-md {
+    background-color: rgb(30, 30, 30);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 40px;
+    min-width: 500px;
+    align-items: center;
+}
+
+.popup-container-lg {
+    background-color: rgb(30, 30, 30);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 40px;
+    min-width: 600px;
+    align-items: center;
+}
+
+.popup-container-fullscreen {
+    background-color: rgb(30, 30, 30);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 40px;
+    min-width: 100%;
+    min-height: 100%;
+    align-items: flex-start;
+}
+
+/* ===== SHARED TITLE STYLES ===== */
+.popup-title {
+    font-size: 48px;
+    color: white;
+    -unity-font-style: bold;
+    margin-bottom: 30px;
+}
+
+/* ===== SHARED HEADER STYLES ===== */
+.header {
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.toggle-button {
+    flex-grow: 1;
+    margin-right: 8px;
+    margin-bottom: 0;
+    height: 40px;
+    font-size: 16px;
+}
+
+/* Active state for toggle buttons */
+.toggle-button.active {
+    background-color: rgb(60, 120, 180);
+    border-color: rgb(80, 140, 200);
+}
+
+.toggle-button.active:hover {
+    background-color: rgb(70, 130, 190);
+}
+
+/* ===== INPUT CONTROLS ===== */
+.text-input {
+    background-color: rgb(40, 40, 40);
+    border-color: rgb(70, 70, 70);
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 10px 12px;
+    color: white;
+    font-size: 16px;
+    height: 40px;
+}
+
+.text-input:focus {
+    border-color: rgb(100, 150, 200);
+}
+
+.toggle {
+    margin-top: 8px;
+    color: rgb(180, 180, 180);
+}
+
+
+.icon-button {
+    width: 45px;
+    height: 40px;
+    font-size: 20px;
+    margin-bottom: 0;
+    flex-grow: 0;
+}

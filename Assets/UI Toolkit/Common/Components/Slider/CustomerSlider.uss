@@ -1,0 +1,22 @@
+.custom-slider {
+    height: 40px;
+    border-width: 0;
+    background-color: transparent;
+}
+
+.slider-track {
+    background-image: url("project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/Sliders/SlimSlider_Base.png?fileID=2800000&guid=33542a139b608934392e08f7132d7546&type=3#SlimSlider_Base");
+    height: 40px;
+    border-radius: 5px;
+    border-width: 0;
+    background-color: transparent;
+}
+
+.slider-thumb {
+    width: 30px;
+    height: 30px;
+    background-image: url("project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/Sliders/SlimSlider_Green_Pointer.png?fileID=2800000&guid=13e285832a313904aa769c66ec53560e&type=3#SlimSlider_Green_Pointer");
+    border-radius: 15px;
+    border-width: 0;
+    background-color: transparent;
+}

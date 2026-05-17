@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/UpgradeMenuUI/UpgradeMenu.uss?fileID=7433441132597879392&amp;guid=a11721620138436bb379eb975a6420c2&amp;type=3#UpgradeMenu" />
+    <ui:Button name="UpgradeToggleBtn" text="Upgrades" class="upgrade-toggle-btn" />
+    <ui:VisualElement name="UpgradePanel" class="upgrade-panel">
+        <ui:Label text="Upgrades" class="upgrade-title" />
+        <ui:VisualElement name="UpgradeRowContainer" class="upgrade-row-container" />
+    </ui:VisualElement>
+</ui:UXML>

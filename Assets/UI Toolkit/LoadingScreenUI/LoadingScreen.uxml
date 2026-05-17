@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/LoadingScreenUI/LoadingScreen.uss?fileID=7433441132597879392&amp;guid=7cd1cab5c90f44b5ae4bb4c8c50fc83e&amp;type=3#LoadingScreen" />
+    <ui:VisualElement name="root" class="loading-container">
+        <ui:VisualElement name="ContentContainer" class="loading-content">
+            <ui:Label text="Generating World..." name="TitleLabel" class="loading-title" />
+            <ui:Label text="Seed: 12345" name="SeedLabel" class="loading-seed" />
+            <ui:VisualElement name="ProgressBarContainer" class="progress-container">
+                <ui:VisualElement name="ProgressBarFill" class="progress-fill" />
+            </ui:VisualElement>
+            <ui:Label text="0%" name="ProgressLabel" class="progress-label" />
+            <ui:Label text="Generating terrain..." name="StatusLabel" class="status-label" />
+            <ui:VisualElement name="LoadingSpinner" class="loading-spinner" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

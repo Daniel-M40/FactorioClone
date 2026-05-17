@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/StatisticsPanelUI/StatisticsPanel.uss?fileID=7433441132597879392&amp;guid=35f48fadc1d04146ac10f837ee28acbe&amp;type=3#StatisticsPanel" />
+    <ui:Button name="StatsToggleBtn" text="Statistics" class="stats-toggle-btn" />
+    <ui:VisualElement name="StatsPanel" class="stats-panel">
+        <ui:Label text="Statistics" class="stats-title" />
+        <ui:Label name="StatsTimePlayed" class="stats-time" />
+        <ui:Label text="Items Produced" class="stats-section-title" />
+        <ui:VisualElement name="StatsProducedContainer" class="stats-container" />
+        <ui:Label text="Items Delivered" class="stats-section-title" />
+        <ui:VisualElement name="StatsDeliveredContainer" class="stats-container" />
+    </ui:VisualElement>
+</ui:UXML>

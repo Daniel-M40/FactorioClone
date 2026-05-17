@@ -1,0 +1,91 @@
+.upgrade-toggle-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.upgrade-panel {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    width: 320px;
+    background-color: rgba(25, 25, 25, 0.9);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.upgrade-title {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.upgrade-row {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(75, 75, 75, 1);
+}
+
+.upgrade-row-header {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.upgrade-name {
+    color: white;
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.upgrade-tier {
+    color: rgba(180, 180, 180, 1);
+    font-size: 12px;
+}
+
+.upgrade-multiplier {
+    color: rgba(128, 230, 128, 1);
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.upgrade-requirements {
+    margin-top: 4px;
+}
+
+.req-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.req-item-label {
+    color: white;
+    font-size: 11px;
+    width: 80px;
+}
+
+.req-bar-bg {
+    flex-grow: 1;
+    height: 12px;
+    background-color: rgba(50, 50, 50, 1);
+    border-radius: 3px;
+}
+
+.req-bar-fill {
+    height: 100%;
+    background-color: rgba(75, 200, 75, 1);
+    border-radius: 3px;
+}
+
+.req-count-label {
+    color: white;
+    font-size: 11px;
+    width: 50px;
+    -unity-text-align: middle-right;
+}
+
+.req-hub-gate-label {
+    color: white;
+}

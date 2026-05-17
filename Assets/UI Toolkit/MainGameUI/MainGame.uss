@@ -1,0 +1,159 @@
+#HUD-container {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.header {
+    height: auto;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 12px;
+    margin-top: 5px;
+}
+
+.body {
+    flex-grow: 1;
+    padding: 10px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.footer {
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+}
+
+.score-container {
+    width: 25%;
+    background-color: rgb(240, 240, 240);
+    border-radius: 6px;
+    padding: 8px;
+    margin: 10px;
+    align-items: flex-start;
+    height: 100%;
+}
+
+.score-container-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(40, 40, 40);
+    text-align: left;
+}
+
+.countdown-container {
+    display: flex;
+}
+
+.timer-label {
+    font-size: 32px;
+    color: white;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    position: absolute;
+    left: 50%;
+    translate: -50% 0;
+    top: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.xp-bar-container {
+    width: 100%;
+    height: 20px;
+    background-color: rgba(40, 40, 40, 0.8);
+    border-radius: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.xp-bar-fill {
+    height: 100%;
+    width: 0%;
+    background-color: rgb(100, 200, 255);
+    border-radius: 0;
+    transition-duration: 0.3s;
+}
+
+.health-bar-container {
+    width: 300px;
+    height: 24px;
+    background-color: rgba(40, 40, 40, 0.8);
+    border-radius: 6px;
+    border-width: 2px;
+    border-color: rgb(80, 80, 80);
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    translate: -50% 0;
+}
+
+.health-bar-fill {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(220, 50, 50);
+    border-radius: 4px;
+    transition-duration: 0.2s;
+}
+
+.bar-label {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    font-size: 14px;
+    color: white;
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* ===== ABILITIES DISPLAY ===== */
+.abilities-container {
+    position: absolute;
+    bottom: 60px;
+    left: 20px;
+    flex-direction: column;
+}
+
+.abilities-row {
+    flex-direction: row;
+    margin-bottom: 5px;
+}
+
+.ability-icon {
+    width: 48px;
+    height: 48px;
+    margin-right: 5px;
+    background-color: rgba(30, 30, 30, 0.8);
+    border-radius: 6px;
+    border-width: 2px;
+    border-color: rgb(80, 80, 80);
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.ability-icon-image {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.ability-level {
+    font-size: 10px;
+    color: white;
+    -unity-font-style: bold;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 1px 4px;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+.ability-icon--weapon {
+    border-color: rgb(255, 180, 50);
+}
+
+.ability-icon--passive {
+    border-color: rgb(100, 200, 255);
+}

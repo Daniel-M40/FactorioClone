@@ -1,0 +1,17 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/MainGame.uss?fileID=7433441132597879392&amp;guid=2c79da1ae866aa74584690060c68421d&amp;type=3#MainGame" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/UpgradeMenuUI/UpgradeMenu.uss?fileID=7433441132597879392&amp;guid=a11721620138436bb379eb975a6420c2&amp;type=3#UpgradeMenu" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/MachineToolbarUI/MachineToolbar.uss?fileID=7433441132597879392&amp;guid=fd14fcd5f9fb48d886414eb26455ea05&amp;type=3#MachineToolbar" />
+    <ui:VisualElement name="Root" style="flex-grow: 1; width: 100%; height: 100%;">
+        <ui:VisualElement class="header">
+            <ui:Label name="TimerLabel" text="00:00" class="timer-label" />
+        </ui:VisualElement>
+        <ui:VisualElement class="body" />
+        <ui:VisualElement class="footer">
+            <ui:VisualElement name="MachineToolbar" class="machine-toolbar">
+                <ui:VisualElement name="MachineToolbarSlots" class="machine-toolbar-slots" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

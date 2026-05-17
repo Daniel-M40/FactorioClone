@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2278582869889435388
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3211677089499317410}
+  - component: {fileID: 1342066582653101563}
+  m_Layer: 0
+  m_Name: MapGeneration
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3211677089499317410
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278582869889435388}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.76086, y: -3.78235, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1342066582653101563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278582869889435388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8e360fe6cbdcb343a88582f08e721dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapGeneration
+  presets: {fileID: 11400000, guid: a5d7a16938e23d346b7309f646d275f0, type: 2}
+  biomeThresholds: {fileID: 11400000, guid: ecfeea153059e9840b78c0116c51c6df, type: 2}
+  generationSettings: {fileID: 11400000, guid: 9e4894422b8aae64490b06548300630e, type: 2}
+  resourceSmartObject:
+  - {fileID: 3947968162861777131, guid: 6a35b068f50aa1b4c93c94149fcce950, type: 3}
+  - {fileID: 3947968162861777131, guid: 599c79fe3cb91d34fbc70234b9250f05, type: 3}
+  resourceContainerName: Resources
+  villagerContainerName: Villages
+  worldTilemap: {fileID: 0}
+  forestTile: {fileID: 11400000, guid: c12d5dce0d62b4b47bbc392f6fc8ad04, type: 2}
+  plainsTile: {fileID: 11400000, guid: c12d5dce0d62b4b47bbc392f6fc8ad04, type: 2}

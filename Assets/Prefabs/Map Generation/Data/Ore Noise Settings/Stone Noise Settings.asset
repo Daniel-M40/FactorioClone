@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 211c2442679a495582903676a07da606, type: 3}
+  m_Name: Stone Noise Settings
+  m_EditorClassIdentifier: GameAssembly::MapGenerationSystem.Data.OreDefinition
+  tile: {fileID: 11400000, guid: 7e6ebba74f205324c8eba380d05d09f9, type: 2}
+  prefab: {fileID: 6571571390154267887, guid: 69b7159588a7b7d4f955efca95b4ad9a, type: 3}
+  threshold: 0.85
+  noiseSettings:
+    scale: 30
+    offset: 750
+    octaves: 4

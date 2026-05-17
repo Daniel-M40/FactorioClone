@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/Common/Components/Button/CustomButton.uss?fileID=7433441132597879392&amp;guid=6ac6b254a72382549bea125ff178760a&amp;type=3#CustomButton" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuUI/MainMenu.uss?fileID=7433441132597879392&amp;guid=00000000000000000000000000000000&amp;type=3#MainMenu" />
+    <ui:VisualElement name="Root" class="main-menu-root">
+        <ui:VisualElement name="MainMenuContainer" class="popup-container-md">
+            <ui:Label text="VAMPIRE SURVIVORS" name="TitleLabel" class="main-menu-title" />
+            <ui:Label text="Clone" name="SubtitleLabel" class="main-menu-subtitle" />
+            <ui:VisualElement name="ButtonContainer" class="button-container">
+                <ui:Button text="Start Game" name="StartButton" class="menu-button btn-primary" />
+                <ui:Button text="Settings" name="SettingsButton" class="menu-button" />
+                <ui:Button text="Quit" name="QuitButton" class="menu-button btn-danger" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

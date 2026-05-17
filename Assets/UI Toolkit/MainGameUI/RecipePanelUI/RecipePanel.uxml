@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/popupStyles.uss?fileID=7433441132597879392&amp;guid=9d2e5e0760204d3caaa69d49b71136b8&amp;type=3#popupStyles" />
+    <Style src="project://database/Assets/UI%20Toolkit/MainGameUI/RecipePanelUI/RecipePanel.uss?fileID=7433441132597879392&amp;guid=16f46705c71d4da8b28dde1497bb8d09&amp;type=3#RecipePanel" />
+    <ui:Button name="RecipeToggleBtn" text="Recipes" class="recipe-toggle-btn" />
+    <ui:VisualElement name="RecipePanel" class="recipe-panel">
+        <ui:Label text="Recipes" class="recipe-title" />
+        <ui:VisualElement name="RecipeListContainer" class="recipe-list-container" />
+    </ui:VisualElement>
+</ui:UXML>

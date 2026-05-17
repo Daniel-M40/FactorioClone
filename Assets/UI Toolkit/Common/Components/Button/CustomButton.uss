@@ -1,0 +1,82 @@
+.custom-button {
+    width: 300px;
+    height: 50px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: white;
+    border-width: 0;
+    background-color: transparent;
+    background-image: url("project://database/Assets/UI%20Toolkit/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Large_Blue_Square.png?fileID=2800000&guid=49c94f9cf92422048a6f9a1554f70378&type=3#ButtonText_Large_Blue_Square");
+}
+
+.custom-button--action {
+    background-image: url('project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Small_Blue_Square.png?fileID=2800000&guid=ce9af72eb28e0b04185789c6af73a8f6&type=3#ButtonText_Small_Blue_Square');
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    border-width: 0;
+    background-color: transparent;
+}
+
+.custom-button--action:hover {
+    -unity-background-image-tint-color: rgb(15, 129, 136);
+}
+
+.custom-button--action:focus {
+    -unity-background-image-tint-color: rgb(15, 129, 136);
+    border-color: rgb(255, 255, 0);
+    border-width: 3px;
+}
+
+.custom-button--danger {
+    background-image: url('project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Small_Blank_Square.png?fileID=2800000&guid=9fdda12c6a5398647a589e88da8695f7&type=3#ButtonText_Small_Blank_Square');
+    -unity-background-image-tint-color: rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    border-width: 0;
+    background-color: transparent;
+}
+
+.custom-button--danger:hover {
+    -unity-background-image-tint-color: rgb(156, 3, 3);
+}
+
+.custom-button--danger:focus {
+    -unity-background-image-tint-color: rgb(156, 3, 3);
+    border-color: rgb(255, 255, 0);
+    border-width: 3px;
+}
+
+.custom-button--secondary {
+    background-image: url('project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Large_GreyOutline_Square.png?fileID=2800000&guid=e7328bd8feeb8fd46aae5f003f48ad54&type=3#ButtonText_Large_GreyOutline_Square');
+    color: rgb(255, 255, 255);
+    -unity-background-image-tint-color: rgb(174, 174, 174);
+    border-width: 0;
+    background-color: transparent;
+}
+
+.custom-button--secondary:hover {
+    -unity-background-image-tint-color: rgb(59, 59, 59);
+}
+
+.custom-button--secondary:focus {
+    -unity-background-image-tint-color: rgb(59, 59, 59);
+    border-color: rgb(255, 255, 0);
+    border-width: 3px;
+}
+
+.custom-button--tertiary {
+    background-image: url('project://database/Assets/UI/Giant%20Basic%20GUI%20Bundle%20(Royalty%20Free)/ButtonsText/ButtonText_Small_Orange_Square.png?fileID=2800000&guid=5a7db1d0c2b357a46b6965ce098793a0&type=3#ButtonText_Small_Orange_Square');
+    color: rgb(255, 255, 255);
+    border-width: 0;
+    background-color: transparent;
+}
+
+.custom-button--tertiary:hover {
+    -unity-background-image-tint-color: rgb(153, 153, 153);
+}
+
+.custom-button--tertiary:focus {
+    -unity-background-image-tint-color: rgb(153, 153, 153);
+    border-color: rgb(255, 255, 0);
+    border-width: 3px;
+}

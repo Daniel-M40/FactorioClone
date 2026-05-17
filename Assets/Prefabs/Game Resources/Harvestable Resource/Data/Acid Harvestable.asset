@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80661b25600d439fb7ec1f0bfa5d59cd, type: 3}
+  m_Name: Acid Harvestable
+  m_EditorClassIdentifier: Assembly-CSharp::GameResources.Havestable.HarvestableResourceData
+  itemName: Acid
+  itemSprite: {fileID: -1017452262, guid: d6e8aa39ae52d414ea16bc2235ca4dbe, type: 3}
+  resourceData: {fileID: 11400000, guid: 899bee5a1e835b94f9d50ebbb9b89b6e, type: 2}
+  resource: {fileID: 6183521804854872333, guid: 659839ad8f278ca4a891e4bf1cacf539, type: 3}
+  totalAmount: 2000

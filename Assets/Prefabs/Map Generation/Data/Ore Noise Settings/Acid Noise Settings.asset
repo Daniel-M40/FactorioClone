@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 211c2442679a495582903676a07da606, type: 3}
+  m_Name: Acid Noise Settings
+  m_EditorClassIdentifier: GameAssembly::MapGenerationSystem.Data.OreDefinition
+  tile: {fileID: 11400000, guid: 47a2fd3234c9bcb41953a05796667822, type: 2}
+  prefab: {fileID: 6571571390154267887, guid: c5412a57ed17c7c428c44b5a9053c2c4, type: 3}
+  threshold: 0.65
+  noiseSettings:
+    scale: 30
+    offset: 1000
+    octaves: 4

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1727db5f4f489848a541c9857af5ff1, type: 3}
+  m_Name: MainMainMusic
+  m_EditorClassIdentifier: Assembly-CSharp::Audio.Song
+  reverbTail: 0.462
+  intensityClips:
+  - {fileID: 8300000, guid: a73435663a79d954bb09df112aa04933, type: 3}
+  - {fileID: 8300000, guid: 4c3c956cacda12c45a72266c523e72ed, type: 3}
+  - {fileID: 8300000, guid: d3750dc1b136b384da592d259e2b5869, type: 3}

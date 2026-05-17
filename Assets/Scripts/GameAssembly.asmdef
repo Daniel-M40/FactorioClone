@@ -1,0 +1,21 @@
+{
+    "name": "GameAssembly",
+    "rootNamespace": "",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.VisualScripting.Core",
+        "NaughtyAttributes.Core",
+        "UtilityAssembly",
+        "EasyButtons",
+        "Unity.2D.Tilemap.Extras"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
